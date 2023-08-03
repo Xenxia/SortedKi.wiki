@@ -3,6 +3,8 @@
     <h1 align="center">SortedKi Wiki</h1>
 </div>
 
+SortedKi est un utilitaire qui vous permet de trié vos fichier grâce à des règles défini
+
 ### Menu
 
 - [Main](https://github.com/Xenxia/SortedKi/wiki/Main)
