@@ -9,4 +9,4 @@
 
 | Button | Description |
 |----|----|
-| ![empty]() | - |
+| ![]() | - |
