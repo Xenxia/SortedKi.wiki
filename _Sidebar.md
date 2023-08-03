@@ -11,5 +11,5 @@
 ### [Source](https://github.com/Xenxia/SortedKi/wiki/Source)
 ### [About](https://github.com/Xenxia/SortedKi/wiki/About)
 ---
-#### [Config](https://github.com/Xenxia/SortedKi/wiki/Config)
+### [Config](https://github.com/Xenxia/SortedKi/wiki/Config)
 
