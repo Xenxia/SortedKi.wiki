@@ -1,5 +1,9 @@
 # [Home](https://github.com/Xenxia/SortedKi/wiki)
 
+## Use
+### [Download](https://github.com/Xenxia/SortedKi/wiki/Download)
+### [Install](https://github.com/Xenxia/SortedKi/wiki/Install)
+
 ## Menu
 ### [Main](https://github.com/Xenxia/SortedKi/wiki/Main)
 ### [Option](https://github.com/Xenxia/SortedKi/wiki/Option)
