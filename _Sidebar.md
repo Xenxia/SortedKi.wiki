@@ -1,7 +1,7 @@
 # [Home](https://github.com/Xenxia/SortedKi/wiki)
 
 ## Menu
-### Main
+### [Main](https://github.com/Xenxia/SortedKi/wiki/Main-menu)
 ### Option
 ### Rules
 ### Source
