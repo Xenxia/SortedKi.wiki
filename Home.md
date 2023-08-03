@@ -7,7 +7,7 @@
 ### Use
 
 - [Download](https://github.com/Xenxia/SortedKi/wiki/Download)
-- [Install](https://github.com/Xenxia/SortedKi/wiki/Install)
+- [Install-Uninstall](https://github.com/Xenxia/SortedKi/wiki/Install-%7C-Uninstall)
 
 ### Menu
 
