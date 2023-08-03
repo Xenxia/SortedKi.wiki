@@ -4,6 +4,11 @@
     <p> SortedKi is a utility that allows you to sort your files using defined rules. </p>
 </div>
 
+### Use
+
+- [Download](https://github.com/Xenxia/SortedKi/wiki/Download)
+- [Install](https://github.com/Xenxia/SortedKi/wiki/Install)
+
 ### Menu
 
 - [Main](https://github.com/Xenxia/SortedKi/wiki/Main)
