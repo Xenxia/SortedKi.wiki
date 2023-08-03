@@ -1,5 +1,6 @@
-# [Menu](https://github.com/Xenxia/SortedKi/wiki)
+# [Home](https://github.com/Xenxia/SortedKi/wiki)
 
+## Menu
 ### Main
 ### Option
 ### Rules
