@@ -5,7 +5,7 @@
 
 ### Menu
 
-- [Main](https://github.com/Xenxia/SortedKi/wiki/Main-menu)
+- [Main](https://github.com/Xenxia/SortedKi/wiki/Main)
 - Option
 - Rules
 - Sources
