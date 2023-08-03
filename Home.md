@@ -1,9 +1,8 @@
 <div align="center">
     <img width="100" src="https://raw.githubusercontent.com/Xenxia/SortedKi/master/assets/img/icon.png" />
     <h1 align="center">SortedKi Wiki</h1>
+    <p> SortedKi is a utility that allows you to sort your files using defined rules. </p>
 </div>
-
-SortedKi est un utilitaire qui vous permet de trié vos fichier grâce à des règles défini
 
 ### Menu
 
