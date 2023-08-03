@@ -1,7 +1,7 @@
-## Menu
+# Menu
 
-#### Main
-#### Option
-#### Rules
-#### Source
-#### About
+## Main
+## Option
+## Rules
+## Source
+## About
