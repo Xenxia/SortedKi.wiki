@@ -10,3 +10,6 @@
 ### [Rules](https://github.com/Xenxia/SortedKi/wiki/Rules)
 ### [Source](https://github.com/Xenxia/SortedKi/wiki/Source)
 ### [About](https://github.com/Xenxia/SortedKi/wiki/About)
+---
+#### [Config](https://github.com/Xenxia/SortedKi/wiki/Config)
+
