@@ -4,6 +4,7 @@
     <img width="500" src="https://raw.githubusercontent.com/Xenxia/SortedKi/master/assets/img/option.png" />
 </div>
 
+---
 
 | Button| Description |
 |----|----|
