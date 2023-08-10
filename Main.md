@@ -5,10 +5,13 @@
 </div>
 
 
-### Button
-
 | Button | Description |
 |----|----|
 | ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/start.png) | Start sorting |
 | ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/clear.png) | Clear console |
 | ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/option.png) | Open option menu |
+
+| Interface | Description |
+|----|----|
+| Language | Specifies the language used |
+| Version | Indicates the current version. If red, the software is not up to date, and you can click on it. |
