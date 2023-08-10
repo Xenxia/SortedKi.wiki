@@ -8,6 +8,7 @@ To download the software go to the GitHub [release page](https://github.com/Xenx
 
 ### Version :
 
+- 3.0.0
 - <u>3.0.0b</u>
 - 2.0.1
 - 2.0.0
