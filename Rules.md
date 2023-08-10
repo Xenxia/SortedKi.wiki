@@ -4,6 +4,8 @@
     <img width="500" src="https://raw.githubusercontent.com/Xenxia/SortedKi/master/assets/img/rules.png" />
 </div>
 
+---
+
 ### Rules
 
 | Button | Description |
