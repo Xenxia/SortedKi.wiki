@@ -6,6 +6,12 @@
 
 ---
 
+| Button | Description |
+|----|----|
+| Save | To save config and return option menu |
+| Return | To return option menu without save |
+
+
 ### Rules
 
 | Button | Description |
@@ -18,3 +24,20 @@
 | ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/down.png) | To lower the rule |
 | ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/selectNone.png) | To deselect |
 | ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/on.png) | To enable / disable the rule |
+
+### Sorting exception
+
+| Button | Description |
+|----|----|
+| ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/add.png) | To add a exception |
+| ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/delete.png) | To delete a exception |
+
+| Click | Description |
+|----|----|
+|Double| To edit exception|
+
+### Unsorted
+
+| Button | Description |
+|----|----|
+| ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/on.png) | To enable / disable the unsorted function |
