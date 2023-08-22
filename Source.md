@@ -4,6 +4,13 @@
     <img width="500" src="https://raw.githubusercontent.com/Xenxia/SortedKi/master/assets/img/sources.png" />
 </div>
 
+---
+
+| Button | Description |
+|----|----|
+| Save | To save config and return option menu |
+| Return | To return option menu without save |
+
 
 ### Source
 
