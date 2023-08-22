@@ -4,6 +4,11 @@
     <img width="500" src="https://raw.githubusercontent.com/Xenxia/SortedKi/master/assets/img/about.png" />
 </div>
 
+---
+
+| Button | Description |
+|----|----|
+| Return | To return option menu |
 
 ### Button
 
