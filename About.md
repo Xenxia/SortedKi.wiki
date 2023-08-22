@@ -14,4 +14,6 @@
 
 | Button | Description |
 |----|----|
-| ![]() | - |
+| ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/github.png) | to redirect to the project page |
+| ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/info.png) | to redirect to the wiki page |
+| ![](https://raw.githubusercontent.com/Xenxia/SortedKi/master/img/copy.png) | to copy system info to clipboard |
